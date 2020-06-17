@@ -1,9 +1,9 @@
 Welcome to the redis-clone wiki!
-* **root folder**
-  - **hashmap**
+* **/redis-clone/**
+  - **/hashmap/**
     - **hashmap.go** Implementations of thread safe hashmap
     - **hashmap_test.go** basic tests for testing the hashmap
-  - **sortedSetMap**
+  - **/sortedSetMap/**
     - **sortedset.go** Implementation of Skiplist, Sorted Set Map
     = **sortedset_test.go** B
   - **main.go** Main entry point that loads the in-memory db and http server for client handling
