@@ -12,3 +12,5 @@ Welcome to the redis-clone wiki!
   - **inmemstore_test.go** e2e tests for every command including AOF persistence tests.
   - **command.go** helper code used to parse command. called from inmemstore.go
 
+Run following command to get names and comments and description of code:
+`go doc -u -all`
